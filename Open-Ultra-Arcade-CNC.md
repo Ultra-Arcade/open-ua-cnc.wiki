@@ -32,8 +32,34 @@ All cases are to be made with a laser cut router. Let's begin!
      x8 2mm Screw
      x8 4mm Screw
 
-## Step 1 - Setting up the Bluepill
+## Step 1.0 - Setting up the Bluepill
 
 ![wiki1](https://user-images.githubusercontent.com/11778557/181117829-e4ff4072-2a2a-4406-ad79-729e7ef4393c.jpg)
 
 With all tools in hand, it's time to setup your Bluepill. 
+
+We'll be using the soldering iron & flux first. 
+
+If you have no prior experience in soldering, I highly recommend you to [watch a brief explanation on how to solder and the necessary precautions](https://www.youtube.com/watch?v=Qps9woUGkvI) before attempting this step.
+
+### Step 1.1 - Soldering the Bluepill
+
+![wiki2](https://user-images.githubusercontent.com/11778557/181120282-a8cb4008-8a77-4c9b-9101-1019c7f712b4.jpg)
+
+Begin by placing the two sets of headers that most likely came with your Bluepill on the breadboard on the "C" and "G" columns (if you're using a standard 400 tie points breadboard) with its USB port facing outwards. 
+
+These columns will provide you the space necessary to fit the cables needed later on.
+
+After placing it correctly, begin to solder every point until it's finished.
+
+### Step 1.2 - Flashing the Bluepill
+
+![wiki3](https://user-images.githubusercontent.com/11778557/181121425-444864b6-0691-42ab-982f-02bb89d8b2ac.jpg)
+
+With all its points soldered, it's time to flash the Open Ultra Arcade CNC's software into the Bluepill.
+
+This software is forked from [jmgao's PassingLink](https://github.com/passinglink/passinglink).
+
+Connect your preferred flashing hardware to the Bluepill and boot up your flashing software.
+
+For the purpose of this documentation, I'll be using a STLink-V2 as the hardware and [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) as the software.

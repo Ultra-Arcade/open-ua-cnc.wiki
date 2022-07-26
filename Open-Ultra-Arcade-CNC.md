@@ -31,3 +31,9 @@ All cases are to be made with a laser cut router. Let's begin!
      x12 2mm Nut
      x8 2mm Screw
      x8 4mm Screw
+
+## Step 1 - Setting up the Bluepill
+
+![wiki1](https://user-images.githubusercontent.com/11778557/181117829-e4ff4072-2a2a-4406-ad79-729e7ef4393c.jpg)
+
+With all tools in hand, it's time to setup your Bluepill. 

@@ -2,7 +2,7 @@
 
 This project's goal is to provide all the necessary data to build your own arcade controller from the ground up.
 
-From regular Arcade Sticks to Hitboxes, your creativity is the limit. No prior experience is needed to build any of the controllers presented in this project.
+From regular Arcade Sticks to Hitboxes, your creativity is the limit.
 
 All cases are to be made with a laser cut router.
 
@@ -91,6 +91,6 @@ If you have no prior experience flashing devices, I recommend you to [watch this
 
 ### 4.1 - Connections Diagram
 
-### 4.2 - Connections and Testing
+### 4.2 - Connecting and Testing
 
 ## Step 5.0 - Finalizing the Controller

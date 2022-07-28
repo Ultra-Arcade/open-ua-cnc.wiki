@@ -71,7 +71,29 @@ If you have no prior experience flashing devices, I recommend you to [watch this
 
 ## Step 2.0 - Setting up the Cables
 
+![wiki4](https://user-images.githubusercontent.com/11778557/181589480-bf862d4a-8365-432b-8961-19cbac4aa8f1.jpg)
+
+Let's begin by stripping the wires.
+ 
+In this example, we'll be building a regular 8-button arcade stick with three extra buttons on the side.
+
+Pick up 13 Dupont Jumper cables and trim their female side. 
+
+After that, strip them so that we can add the Faston terminals.
+
+
+
 ### 2.1 - Signal Cables
+
+![wiki5](https://user-images.githubusercontent.com/11778557/181591942-e404b115-f174-4dad-ba94-b0dce3d90be9.jpg)
+
+Let's finish up all the signal cables for the controller.
+
+Pick up 11 of the previous cables and crimp them.
+
+In this guide, I'll be using pre-insulated 2.4mm terminals because they're compatible with my wire crimper.
+
+You can also use regular ones and create them by using pliers.
 
 ### 2.2 - Ground Cables
 

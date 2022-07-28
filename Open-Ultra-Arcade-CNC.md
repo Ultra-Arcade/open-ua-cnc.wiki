@@ -4,7 +4,7 @@ This project's goal is to provide all the necessary data to build your own arcad
 
 From regular Arcade Sticks to Hitboxes, your creativity is the limit.
 
-All cases are to be made with a laser cut router.
+All cases are to be cut by a CNC Router.
 
 ## Pre-Requisites
 
@@ -181,17 +181,44 @@ This is not an enforced rule, we'll be doing this to assign directions to the Bl
 
 ![wiki14](https://user-images.githubusercontent.com/11778557/181627063-2c468339-d653-455e-a601-ae2ae53b5da9.jpg)
 
-Place the frontal part of the controller at the top of the case followed by your printed artwork and then the acrylic piece for added protection.
+Place the frontal part of the controller at the top of the case followed by your artwork and the acrylic piece.
 
-The buttons should come next and hold everything in place. Finish it by putting the stick's dustwasher and screwing the balltop to the shaft.
+The buttons should come next and hold everything in place. 
+
+Finish it by putting the stick's dustwasher and screwing the balltop to the shaft.
 
 ## Step 4.0 - Connecting the Cables
 
 ![wiki16](https://user-images.githubusercontent.com/11778557/181629799-e7cee28f-57bf-4a06-93f8-4a9bc75720b6.jpg)
 
+Now that the case is completed, let's give it life by assigning connections to the buttons.
+
+You will need to put the male part of the cable to the proper female slots on the breadboard by following the diagram presented below.
 
 ### 4.1 - Connections Diagram
 
 ### 4.2 - Connecting and Testing
 
+![wiki19](https://user-images.githubusercontent.com/11778557/181635842-5cf14d64-bbee-42b0-8ec1-4d96e28ac068.jpg)
+
+Place the signal cables into their respective buttons and one GROUND terminal into each button by following the diagram.
+
+Remember that the GROUND cables must be at the correct position, otherwise none of the buttons/directions will work.
+
+Connect the USB V8 cable to your Bluepill and then your computer/console.
+
+I recommend [this website](https://gamepad-tester.com/) to check wether everything's working correctly.
+
 ## Step 5.0 - Finalizing the Controller
+
+![wiki20](https://user-images.githubusercontent.com/11778557/181635944-be6378b0-7740-457e-9ec1-4c57bebaa607.jpg)
+
+It's time to wrap things up!
+
+If your controller is working properly, put the 4 last remaining screws and close the lid.
+
+This was a very basic example on how to build a `Model 1 - Arcade Stick` controller. By following this guide you'll be able to build any other design presented in this project. 
+
+I'll be expanding on this project regularly, providing new designs, improving the wiki and answering any issues presented.
+
+Enjoy your brand new controller!

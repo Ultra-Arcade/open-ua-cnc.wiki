@@ -6,6 +6,13 @@ From regular Arcade Sticks to Hitboxes, your creativity is the limit.
 
 All cases are to be cut by a CNC Router.
 
+## Compatibilty
+
+- Playstation 3
+- Playstation 4 (LEGACY)
+- Nintendo Switch
+- PC / MAC / Linux / Android
+
 ## Pre-Requisites
 
 ### Hardware
@@ -17,21 +24,22 @@ All cases are to be cut by a CNC Router.
      Dupont Jumpers
      2.4mm or 4.8mm Faston Terminal Connectors
      AWG 24 Wire or similar
-     Arcade Buttons/Stick
+     Arcade Buttons (30mm)
+     Sanwa Arcade Stick
 
 ### Tools
 
      Wire Crimper
      Wire Stripper
      Pliers
-     Screwdrivers
+     Screwdrivers / Electric Screwdriver
      Soldering Iron & Flux
      
 ### Nuts & Bolts
 
-     x12 2mm Nut
-     x8 2mm Screw
-     x8 4mm Screw
+     x12 M4 Nuts
+     x8 M4 Allen Screws
+     x8 M4 Flathead Screws
 
 ## Step 1.0 - Setting up the Bluepill
 

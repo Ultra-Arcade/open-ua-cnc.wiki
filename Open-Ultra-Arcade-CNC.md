@@ -97,19 +97,98 @@ You can also use regular ones and create them by using pliers.
 
 ### 2.2 - Ground Cables
 
+![wiki6](https://user-images.githubusercontent.com/11778557/181594675-7c56d5f3-8ac5-4256-8a9c-c06aae270e18.jpg)
+
+Let's create the two sets of ground cables necessary to finish this step.
+
+We'll need to create two daisy chains, one for the buttons on the front and another for the side.
+
+If you don't know what a daisy chain is, I suggest you to [watch this brief explanation](https://www.youtube.com/watch?v=0DkE9upm-qQ) on how to create one.
+
+Pick up your AWG wire and trim it in small pieces, about 10cm should suffice.
+
+One of the sets must have 8 terminals and the other 3 terminals.
+
+![wiki7](https://user-images.githubusercontent.com/11778557/181596858-76347f7e-d2dc-4b4e-b9d6-6535582e86f4.jpg)
+
+The two sets when finished should look like this. 
+
+Reserve them for now and let's build the case next!
+
 ## Step 3.0 - Building the Case
+
+![wiki8](https://user-images.githubusercontent.com/11778557/181598064-9a66eb15-6fd1-497e-9429-cd1cb40b5a0d.jpg)
+
+<p>These are the pieces necessary to build our example case, they are made from 6mm black MDF 
+and were cut with a CNC Router from the designs presented in this project.
+
+I took the designs to a CNC Router business in my city and these are the results. 
+Similar businesses exist all around the world, if you don't own a CNC Router, this is the best way to create these parts.</p>
 
 ### 3.1 - Expanding Holes
 
+![wiki9](https://user-images.githubusercontent.com/11778557/181600186-05f83446-05b0-4d2b-baaa-6f859c6cd2a6.jpg)
+
+The first step before assembling the case is to expand the holes where the flathead screws are going to be.
+
+Pick up an electric screwdriver with a drill bit and expand these holes, as shown in these images.
+
+![wiki10](https://user-images.githubusercontent.com/11778557/181600959-b3ccc966-62e2-4420-91c2-cc1de7061932.jpg)
+
+There are four holes for the Sanwa stick frame to fit and four holes on the back of the case.
+
+After finishing up this step, it's time to build the actual case.
+
 ### 3.2 - Frame Slots
+
+![wiki11](https://user-images.githubusercontent.com/11778557/181624911-2d1fb683-54a2-4931-a1b2-b77bf0f4b9d8.jpg)
+
+Pick up a corner piece and a flathead screw. Put the screw on the expanded hole and the piece on the order side.
+
+Repeat this process for the other three pieces and your result should be just like the picture.
 
 ### 3.3 - Fitting Side Pieces
 
+![wiki12](https://user-images.githubusercontent.com/11778557/181625459-731bf05f-08f3-4e0d-b0d7-eae44070f3f6.jpg)
+
+Grab the bigger pieces and place them on the corner gaps. They should be a tight fit, if you can't place them by hand, I recommend you to use a rubber hammer to put them further down.
+
+These cases are made to be modular, which means its parts are interchangeable and changes can be made easily.
+
 ### 3.4 - Holding the Pieces Together
 
-### 3.5 - Finishing Up The Case
+![wiki13](https://user-images.githubusercontent.com/11778557/181626375-ac475cef-1e4f-4053-8d80-ec316149c5c3.jpg)
 
-## Step 4.0 - Connecting Cables
+Pick up a small corner piece alongside two nuts and screws. Place the nut on the slot and screw it from the side of the case.
+
+Repeat this process with the other three pieces to make your case stable and reinforced.
+
+### 3.5 - Placing the Sanwa Stick
+
+![wiki15](https://user-images.githubusercontent.com/11778557/181627377-27240773-db4d-4bd7-ac44-eb1ecf2d85b4.jpg)
+
+Place the Sanwa Stick from underneath the frontal piece. 
+
+Put a flathead screw inside the expanded hole and a nut on the other side to hold the stick firmly through its holes.
+
+Make sure all nuts are tight and the stick properly aligned.
+
+The 5-pin connector from the stick should be facing the buttons, just like the picture above. 
+
+This is not an enforced rule, we'll be doing this to assign directions to the Bluepill more easily on the next step.
+
+### 3.6 - Finishing Up The Case
+
+![wiki14](https://user-images.githubusercontent.com/11778557/181627063-2c468339-d653-455e-a601-ae2ae53b5da9.jpg)
+
+Place the frontal part of the controller at the top of the case followed by your printed artwork and then the acrylic piece for added protection.
+
+The buttons should come next and hold everything in place. Finish it by putting the stick's dustwasher and screwing the balltop to the shaft.
+
+## Step 4.0 - Connecting the Cables
+
+![wiki16](https://user-images.githubusercontent.com/11778557/181629799-e7cee28f-57bf-4a06-93f8-4a9bc75720b6.jpg)
+
 
 ### 4.1 - Connections Diagram
 

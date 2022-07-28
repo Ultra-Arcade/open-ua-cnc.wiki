@@ -10,7 +10,7 @@ All cases are to be cut by a CNC Router.
 
 ### Hardware
 
-     STM32F103C8T6 or similar (Bluepill, 64k minimum)
+     STM32F103C8T6 or similar (Bluepill, 64k flash minimum)
      USB V8 Cable
      Breadboard (400 tie points recommended)
      ST-Link V2 or similar flashing hardware
@@ -217,7 +217,7 @@ It's time to wrap things up!
 
 If your controller is working properly, put the 4 last remaining screws and close the lid.
 
-This was a very basic example on how to build a `Model 1 - Arcade Stick` controller. By following this guide you'll be able to build any other design presented in this project. 
+This was a very basic example on how to build a `Open Ultra Arcade CNC - Model 1 (Arcade Stick)` controller. By following this guide you'll be able to build any other design presented in this project. 
 
 I'll be expanding on this project regularly, providing new designs, improving the wiki and answering any issues presented.
 

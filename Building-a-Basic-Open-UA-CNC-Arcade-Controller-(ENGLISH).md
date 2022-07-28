@@ -77,7 +77,9 @@ Let's begin by stripping the wires.
  
 In this example, we'll be building a regular 8-button arcade stick with three extra buttons on the side.
 
-Pick up 13 Dupont Jumper cables and trim their female side. 
+This number will vary depending on what style of controller you're building.
+
+Pick up 13 Dupont Jumper cables and trim their female end. 
 
 After that, strip them so that we can add the Faston terminals.
 
@@ -89,7 +91,7 @@ After that, strip them so that we can add the Faston terminals.
 
 Let's finish up all the signal cables for the controller.
 
-Pick up 11 of the previous cables and crimp them.
+Pick up 11 of the previous cables and crimp them. 
 
 In this guide, I'll be using pre-insulated 2.4mm terminals because they're compatible with my wire crimper.
 

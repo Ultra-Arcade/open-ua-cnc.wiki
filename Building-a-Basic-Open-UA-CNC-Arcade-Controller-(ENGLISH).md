@@ -207,13 +207,21 @@ You will need to put the male part of the cable to the proper female slots on th
 
 ### 4.1 - Connections Diagram
 
+![wiki17](https://user-images.githubusercontent.com/11778557/181747272-4736763e-3703-415f-8d0a-2e1be3c1cadf.png)
+
 ### 4.2 - Connecting and Testing
 
 ![wiki19](https://user-images.githubusercontent.com/11778557/181635842-5cf14d64-bbee-42b0-8ec1-4d96e28ac068.jpg)
 
 Place the signal cables into their respective buttons and one GROUND terminal into each button by following the diagram.
 
+As for the stick connections, use regular uncrimped male to female dupont jumpers from the breadboard to the 5 pins.
+
 Remember that the GROUND cables must be at the correct position, otherwise none of the buttons/directions will work.
+
+Most of the breadboards have an adhesive surface on the back that can be peeled of and placed anywhere.
+
+Place it on the bottom of the case to make sure the cables are not hanging by themselves.
 
 Connect the USB V8 cable to your Bluepill and then your computer/console.
 

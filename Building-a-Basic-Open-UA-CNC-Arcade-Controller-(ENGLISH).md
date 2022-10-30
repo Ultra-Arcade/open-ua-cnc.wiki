@@ -6,7 +6,7 @@ From regular Arcade Sticks to Hitboxes, your creativity is the limit.
 
 All cases are to be cut by a CNC Router.
 
-## Compatibilty
+## Compatibility
 
 - Playstation 3
 - Playstation 4 (LEGACY)

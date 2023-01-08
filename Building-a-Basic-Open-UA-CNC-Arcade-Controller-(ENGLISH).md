@@ -6,6 +6,8 @@ From regular Arcade Sticks to Hitboxes, your creativity is the limit.
 
 All cases are to be cut by a CNC Router.
 
+Images are outdated and will be updated soon with their Pi Pico counterpart. The text tutorial still stands on its own.
+
 ## Compatibility
 
 - Playstation 3
@@ -17,14 +19,14 @@ All cases are to be cut by a CNC Router.
 
 ### Hardware
 
-     Raspberry Pi Pico
+     Raspberry Pi Pico or equivalent
      USB V8 Cable
      Breadboard (400 tie points recommended)
      Dupont Jumpers
      2.4mm or 4.8mm Faston Terminal Connectors
      AWG 24 Wire or similar
-     Arcade Buttons (30mm)
-     Sanwa Arcade Stick
+     Arcade Buttons (30mm/24mm)
+     Sanwa Arcade Stick or similar
 
 ### Tools
 
@@ -66,15 +68,12 @@ After placing it correctly, begin to solder every point until it's finished.
 
 With all its points soldered, it's time to flash the Open Ultra Arcade CNC's software into the Pi Pico.
 
-This software is forked from [jmgao's PassingLink](https://github.com/passinglink/passinglink).
+The software we are going to use is [OpenStickComunnity's GP2040-CE](https://github.com/OpenStickCommunity/GP2040-CE).
 
-Connect your preferred flashing hardware to the Bluepill and boot up your flashing software.
+Connect your Pi Pico to your PC. A window will pop with the root of the Pi Pico. 
 
-For the purpose of this documentation, I'll be using a STLink-V2 as the hardware and [STM32 ST-LINK Utility](https://www.st.com/en/development-tools/stsw-link004.html) as the software.
+Drag and drop the UF2 file included in this repository, wait for it to transfer and you're done!
 
-Open ST-LINK Utility, select the firmware inside the `Firmware` folder and flash it to the Bluepill.
-
-If you have no prior experience flashing devices, I recommend you to [watch this brief tutorial](https://www.youtube.com/watch?v=KgR3uM21y7o) on how to do this using this exact hardware/software.
 
 ## Step 2.0 - Setting up the Cables
 
@@ -102,7 +101,7 @@ Pick up 11 of the previous cables and crimp them.
 
 In this guide, I'll be using pre-insulated 2.4mm terminals because they're compatible with my wire crimper.
 
-You can also use regular ones and create them by using pliers.
+You can also use regular ones, locking them in place with pliers.
 
 ### 2.2 - Ground Cables
 
@@ -132,7 +131,7 @@ Reserve them for now and let's build the case next!
 and were cut with a CNC Router from the designs presented in this project.
 
 I took the designs to a CNC Router business in my city and these are the results. 
-Similar businesses exist all around the world, if you don't own a CNC Router, this is the best way to create these parts.</p>
+Similar businesses exist all around the world, if you don't own a CNC Router, this is the best way to order these parts.</p>
 
 ### 3.1 - Expanding Holes
 
@@ -184,7 +183,7 @@ Make sure all nuts are tight and the stick properly aligned.
 
 The 5-pin connector from the stick should be facing the buttons, just like the picture above. 
 
-This is not an enforced rule, we'll be doing this to assign directions to the Bluepill more easily on the next step.
+This is not an enforced rule, we'll be doing this to assign directions to the Pico more easily on the next step.
 
 ### 3.6 - Finishing Up The Case
 
@@ -206,7 +205,7 @@ You will need to put the male part of the cable to the proper female slots on th
 
 ### 4.1 - Connections Diagram
 
-![wiki17](https://user-images.githubusercontent.com/11778557/181747272-4736763e-3703-415f-8d0a-2e1be3c1cadf.png)
+![GP2040Pinout](https://user-images.githubusercontent.com/11778557/211209225-7aa35746-0f52-4559-bc70-c967b2c145f5.png)
 
 ### 4.2 - Connecting and Testing
 
@@ -222,7 +221,7 @@ Most of the breadboards have an adhesive surface on the back that can be peeled 
 
 Place it on the bottom of the case to make sure the cables are not hanging by themselves.
 
-Connect the USB V8 cable to your Bluepill and then your computer/console.
+Connect the USB V8 cable to your Pico and then your computer/console.
 
 I recommend [this website](https://gamepad-tester.com/) to check wether everything's working correctly.
 

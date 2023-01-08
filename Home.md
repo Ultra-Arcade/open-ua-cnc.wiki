@@ -38,9 +38,10 @@ Images are outdated and will be updated soon with their Pi Pico counterpart. The
      
 ### Nuts & Bolts
 
-     x12 M4 Nuts
+     x16 M4 Nuts
      x8 M4 Allen Screws
      x8 M4 Flathead Screws
+     x4 M4 Hex Rivets
 
 ## Step 1.0 - Setting up the Pi Pico
 
@@ -167,7 +168,7 @@ These cases are made to be modular, which means its parts are interchangeable an
 
 ![wiki13](https://user-images.githubusercontent.com/11778557/181626375-ac475cef-1e4f-4053-8d80-ec316149c5c3.jpg)
 
-Pick up a small corner piece alongside two nuts and screws. Place the nut on the slot and screw it from the side of the case.
+Pick up a small corner piece alongside two nuts, two screws and one rivet. Insert the rivet into the piece, place the nuts on the side slots and screw them from the side of the case.
 
 Repeat this process with the other three pieces to make your case stable and reinforced.
 
